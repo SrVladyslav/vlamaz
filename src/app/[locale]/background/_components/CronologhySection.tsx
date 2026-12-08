@@ -41,7 +41,7 @@ const CronologhySection = () => {
     },
     {
       id: 1,
-      time_range: "09/2020 - 08/2021",
+      time_range: "09/2020 - 03/2021",
       title: t("timeline-2-t", { ns: "background" }),
       description: t("timeline-2-d", { ns: "background" }),
       more_info: [
@@ -69,7 +69,7 @@ const CronologhySection = () => {
     },
     {
       id: 2,
-      time_range: "12/2022 - 03/2023",
+      time_range: "06/2022 - 03/2023",
       title: t("timeline-3-t", { ns: "background" }),
       description: t("timeline-3-d", { ns: "background" }),
       more_info: [
@@ -100,7 +100,7 @@ const CronologhySection = () => {
     },
     {
       id: 4,
-      time_range: "01/2023 - 03/2024",
+      time_range: "01/2023 - 02/2024",
       title: t("timeline-6-t", { ns: "background" }),
       description: t("timeline-6-d", { ns: "background" }),
       more_info: [
