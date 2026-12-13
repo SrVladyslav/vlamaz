@@ -55,6 +55,7 @@ export default async function RootLayout({
       dir={locale === "ar-AE" ? "rtl" : "ltr"}
       suppressHydrationWarning
       className={`${rubik.className} ${greatVibes.variable}`}
+      // className={`${rubik.className} ${greatVibes.variable}`}
     >
       <head>
         <link rel="manifest" href="/manifest.json" />

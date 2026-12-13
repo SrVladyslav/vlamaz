@@ -302,7 +302,7 @@ const InputLabel = React.forwardRef<
       ? "left-9 rtl:left-auto rtl:right-9"
       : "left-6 rtl:left-auto rtl:right-1",
     isFloated && [
-      "top-0.5 px-1 text-xs rounded-md font-medium",
+      "top-1.5 px-1 text-xs rounded-md font-medium",
       variant === "flushed" || variant === "flushedfilled"
         ? "-left-[20px] ps-2 rtl:left-auto rtl:-right-[20px]"
         : "left-[20px] rtl:left-auto rtl:right-[2px]",

@@ -10,8 +10,9 @@ const Select = SelectPrimitive.Root;
 const SelectValue = SelectPrimitive.Value;
 const SelectGroup = SelectPrimitive.Group;
 
-interface SelectTriggerProps
-  extends React.ComponentPropsWithoutRef<typeof SelectPrimitive.Trigger> {
+interface SelectTriggerProps extends React.ComponentPropsWithoutRef<
+  typeof SelectPrimitive.Trigger
+> {
   label?: React.ReactNode;
   required?: boolean;
   error?: boolean;
@@ -24,8 +25,9 @@ const SelectTrigger = React.forwardRef<
   <SelectPrimitive.Trigger
     ref={ref}
     className={cn(
-      "group relative flex h-13 w-full items-center justify-between overflow-hidden rounded-2xl border-2 border-transparent bg-[var(--gray-4)] px-6 py-2 pt-4 text-left text-sm font-medium text-[var(--foreground)] transition-all focus:outline-none focus:border-[var(--yellow)]/70 focus:ring-1 focus:ring-[var(--yellow)]/70 disabled:cursor-not-allowed disabled:opacity-50",
-      error && "border-[var(--red)] focus:border-[var(--red)] focus:ring-[var(--red)]",
+      "group relative flex h-13 w-full items-center justify-between overflow-hidden rounded-2xl border-2 border-transparent bg-[var(--gray-4)] px-6 py-2 pt-3 text-left text-sm font-medium text-[var(--foreground)] transition-all focus:outline-none focus:border-[var(--yellow)]/70 focus:ring-1 focus:ring-[var(--yellow)]/70 disabled:cursor-not-allowed disabled:opacity-50",
+      error &&
+        "border-[var(--red)] focus:border-[var(--red)] focus:ring-[var(--red)]",
       className,
     )}
     {...props}
@@ -39,9 +41,7 @@ const SelectTrigger = React.forwardRef<
           )}
         >
           {label}
-          {required && (
-            <span className="ml-0.5 text-[var(--red)]">*</span>
-          )}
+          {required && <span className="ml-0.5 text-[var(--red)]">*</span>}
         </span>
       )}
       <span className="truncate">{children}</span>
