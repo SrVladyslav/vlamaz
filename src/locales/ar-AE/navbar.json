@@ -6,5 +6,18 @@
     "terms-policy":"شروط الاستخدام",
     "privacy-policy":"سياسة الخصوصية",
     "cookies-policy":"سياسة ملفات تعريف الارتباط",
-    "created-with-love": "©2027 · صُنع بحب ♥️ من فلاد!"
+    "created-with-love": "©2027 · صُنع بحب ♥️ من فلاد!",
+    "cookie-banner-text": "نستخدم ملفات تعريف الارتباط لتذكر تفضيلاتك ودعم تحليلاتنا.",
+    "cookie-btn-accept-all": "قبول الكل",
+    "cookie-btn-reject": "رفض غير الضرورية",
+    "cookie-btn-manage": "إدارة ملفات تعريف الارتباط",
+    "cookie-pref-title": "تفضيلات ملفات تعريف الارتباط",
+    "cookie-pref-subtitle": "أدر كيفية استخدامنا لملفات تعريف الارتباط. لا يمكن تعطيل ملفات تعريف الارتباط الأساسية لأنها ضرورية لعمل الموقع.",
+    "cookie-cat-essential-title": "ملفات تعريف الارتباط الأساسية",
+    "cookie-cat-essential-desc": "مطلوبة لتذكر تفضيلات اللغة والمظهر. لا يمكن تعطيلها.",
+    "cookie-cat-essential-badge": "نشطة دائمًا",
+    "cookie-cat-perf-title": "ملفات تعريف الارتباط للأداء",
+    "cookie-cat-perf-desc": "تستخدمها Vercel Analytics وSpeed Insights لجمع بيانات زيارات الصفحات المجهولة وتقارير الأخطاء ومقاييس الأداء لتحسين الموقع.",
+    "cookie-btn-save": "حفظ التفضيلات",
+    "cookie-btn-cancel": "إلغاء"
 }

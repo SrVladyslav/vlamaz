@@ -8,6 +8,7 @@ import { FaArrowRight } from "react-icons/fa6";
 import { MdRocketLaunch } from "react-icons/md";
 
 import { Button } from '@/components/ui/button';
+import { SmallText } from '@/components/ui/text';
 import Image from 'next/image';
 
 const LearnVlamaz =()=>{
@@ -53,12 +54,16 @@ const LearnVlamaz =()=>{
                         </p>
                         <Button
                             asChild
-                            variant="solid"
-                            size="lg"
-                            className='text-white mt-1 bg-[var(--btn-cta-2)] tracking-wide font-medium hover:text-[var(--yellow)]'
+                            variant="default"
+                            size="md"
+                            // Dark button: the yellow CTA would vanish on this yellow card
+                            className='mt-1 bg-[var(--btn-cta-2)] text-white hover:text-[var(--yellow)]'
                         >
                             <a href='https://learn.vlamaz.com' target='_blank' rel='noopener noreferrer'>
-                                {t("learn-go", {ns:"misc"})} <FaArrowRight className='icon-mini'/>
+                                <SmallText color="inherit" weight="semibold">
+                                    {t("learn-go", {ns:"misc"})}
+                                </SmallText>
+                                <FaArrowRight className='icon-mini'/>
                             </a>
                         </Button>
                     </div>

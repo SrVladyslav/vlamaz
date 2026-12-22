@@ -6,5 +6,18 @@
     "terms-policy":"Terms of use",
     "privacy-policy":"Privacy policy",
     "cookies-policy":"Cookie policy",
-    "created-with-love": "©2027 · Created with ♥️ by Vlad!"
+    "created-with-love": "©2027 · Created with ♥️ by Vlad!",
+    "cookie-banner-text": "We use cookies to remember your preferences and support our analytics.",
+    "cookie-btn-accept-all": "Accept all",
+    "cookie-btn-reject": "Reject non-essential",
+    "cookie-btn-manage": "Manage cookies",
+    "cookie-pref-title": "Cookie preferences",
+    "cookie-pref-subtitle": "Manage how we use cookies. Essential cookies are required for the website to function and cannot be disabled.",
+    "cookie-cat-essential-title": "Essential cookies",
+    "cookie-cat-essential-desc": "Required to remember your language and theme preferences. These cannot be disabled.",
+    "cookie-cat-essential-badge": "Always active",
+    "cookie-cat-perf-title": "Performance cookies",
+    "cookie-cat-perf-desc": "Used by Vercel Analytics and Speed Insights to collect anonymous page visit data, error reports, and performance metrics to improve the website.",
+    "cookie-btn-save": "Save preferences",
+    "cookie-btn-cancel": "Cancel"
 }

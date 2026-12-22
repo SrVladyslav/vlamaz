@@ -15,6 +15,7 @@ import { FaArrowRight } from "react-icons/fa6";
 import { MdRocketLaunch } from "react-icons/md";
 
 import { Button } from "@/components/ui/button";
+import { SmallText } from "@/components/ui/text";
 import Link from "next/link";
 
 const Knowledge = () => {
@@ -83,17 +84,16 @@ const Knowledge = () => {
             <div className="relative flex justify-center h-full items-end">
               <Button
                 asChild
-                variant="light"
-                className="cursor-pointer text-[var(--foreground)] font-medium bg-transparent group duration-75
-                                bg-none hover:bg-transparent mt-4
-                                hover:text-[var(--foreground-6)] tracking-wider
-                                border-[2px] border-none hover:border-[var(--foreground-2)]
-                            "
+                variant="ghost"
+                size="md"
+                className="mt-4"
               >
                 <Link href="/contact">
                   <div className="relative flex flex-row gap-2 items-center">
                     {/* <span>{t('misc',{ns:"background"})}</span> */}
-                    <span>👨🏻‍💻 {t("hire-me", { ns: "misc" })}</span>
+                    <SmallText color="inherit" weight="semibold">
+                      👨🏻‍💻 {t("hire-me", { ns: "misc" })}
+                    </SmallText>
                     <FaArrowRight />
                   </div>
                 </Link>
@@ -163,17 +163,16 @@ const Knowledge = () => {
             <div className="relative flex justify-center h-full items-end">
               <Button
                 asChild
-                variant="light"
-                className=" text-[var(--foreground)] font-medium bg-transparent group duration-75
-                                bg-[var(--background)] hover:bg-[var(--background)] mt-4
-                                hover:text-[var(--foreground-6)] tracking-wider
-                                border-[1px] border-[var(--foreground-2)] hover:border-[var(--foreground-2)]
-                            "
+                variant="outline"
+                size="md"
+                className="mt-4"
               >
                 <Link href="/contact" className="cursor-pointer">
                   <div className=" relative flex flex-row gap-2 items-center">
                     {/* <span>{t('misc',{ns:"background"})}</span> */}
-                    <span>{t("hire-me", { ns: "misc" })}</span>
+                    <SmallText color="inherit" weight="semibold">
+                      {t("hire-me", { ns: "misc" })}
+                    </SmallText>
                     <FaArrowRight />
                   </div>
                 </Link>
@@ -236,17 +235,16 @@ const Knowledge = () => {
             <div className="relative flex justify-center h-full items-end">
               <Button
                 asChild
-                variant="light"
-                className="text-[var(--foreground)] font-medium bg-transparent group duration-75
-                                bg-none hover:bg-transparent mt-4
-                                hover:text-[var(--foreground-6)] tracking-wider
-                                border-[2px] border-none hover:border-[var(--foreground-2)]
-                            "
+                variant="ghost"
+                size="md"
+                className="mt-4"
               >
                 <Link href="/contact">
                   <div className="relative flex flex-row gap-2 items-center">
                     {/* <span>{t('misc',{ns:"background"})}</span> */}
-                    <span>{t("contact-8", { ns: "misc" })}</span>
+                    <SmallText color="inherit" weight="semibold">
+                      {t("contact-8", { ns: "misc" })}
+                    </SmallText>
                     <FaArrowRight />
                   </div>
                 </Link>

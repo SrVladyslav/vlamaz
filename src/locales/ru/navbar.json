@@ -6,5 +6,18 @@
     "terms-policy":"Условия использования",
     "privacy-policy":"Политика конфиденциальности",
     "cookies-policy":"Политика cookie",
-    "created-with-love": "©2027 · Создано с ♥️ Владом!"
+    "created-with-love": "©2027 · Создано с ♥️ Владом!",
+    "cookie-banner-text": "Мы используем файлы cookie, чтобы запоминать ваши настройки и поддерживать нашу аналитику.",
+    "cookie-btn-accept-all": "Принять все",
+    "cookie-btn-reject": "Отклонить необязательные",
+    "cookie-btn-manage": "Управление cookie",
+    "cookie-pref-title": "Настройки cookie",
+    "cookie-pref-subtitle": "Управляйте тем, как мы используем файлы cookie. Необходимые файлы cookie нужны для работы сайта, их нельзя отключить.",
+    "cookie-cat-essential-title": "Необходимые cookie",
+    "cookie-cat-essential-desc": "Нужны, чтобы запоминать ваш язык и тему оформления. Их нельзя отключить.",
+    "cookie-cat-essential-badge": "Всегда активны",
+    "cookie-cat-perf-title": "Cookie производительности",
+    "cookie-cat-perf-desc": "Используются Vercel Analytics и Speed Insights для сбора анонимных данных о посещении страниц, отчётов об ошибках и показателей производительности с целью улучшения сайта.",
+    "cookie-btn-save": "Сохранить настройки",
+    "cookie-btn-cancel": "Отмена"
 }

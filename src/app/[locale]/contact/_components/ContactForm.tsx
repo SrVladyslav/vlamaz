@@ -12,6 +12,7 @@ import {
 import { Textarea } from "@/components/ui/textarea";
 import { Input } from "@/components/extendui/input";
 import { Button } from "@/components/ui/button";
+import { BaseText } from "@/components/ui/text";
 
 import { useTranslation } from "react-i18next";
 import { sendEmailToVlad } from "@/actions/emailVladAction";
@@ -264,18 +265,18 @@ const ContactForm = () => {
       />
       <div className="relative w-full flex justify-center col-span-2 duration-100">
         <Button
-          variant="solid"
-          size="lg"
+          variant="default"
+          size="default"
+          fullWidth
           disabled={isLoadingBtn}
-          className="text-[var(--foreground)] font-medium bg-transparent
-                    bg-[var(--btn-cta)] text-[white] w-full
-                    hover:text-[var(--black)]"
           type="submit"
         >
           {isLoadingBtn ? (
             <Loader2 className="h-4 w-4 animate-spin" />
           ) : (
-            t("send", "contact")
+            <BaseText color="inherit" weight="semibold">
+              {t("send", "contact")}
+            </BaseText>
           )}
         </Button>
       </div>
