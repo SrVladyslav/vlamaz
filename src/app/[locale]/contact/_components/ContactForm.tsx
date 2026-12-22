@@ -247,7 +247,7 @@ const ContactForm = () => {
         type="email"
         variant={"filled"}
         label={t("email", { ns: "contact" })}
-        className="col-span-2 sm:col-span-1 duration-100"
+        className="col-span-2 sm:col-span-2 duration-100"
         disabled={isLoadingBtn}
         {...register("email")}
         error={!!errors.email}
