@@ -3,6 +3,7 @@
 import React from "react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
+import { SmallText } from "@/components/ui/text";
 import { FaArrowRight } from "react-icons/fa6";
 import GithubIcon from "@/components/icons/GithubIcon";
 import LinkedinIcon from "@/components/icons/LinkedinIcon";
@@ -127,17 +128,16 @@ const Card = ({ item, delay }: { item: any; delay?: number }) => {
           })}
           {item?.more_info && item?.more_info.length > 0 && (
             <Button
-              variant="light"
-              className="text-[var(--foreground-2)] font-medium bg-transparent
-                            hover:bg-[var(--background-2)]
-                            hover:text-[var(--foreground-2)]
-                        "
+              variant="ghost"
+              size="md"
               onClick={() => {
                 openModal(item?.title, item?.more_info);
               }}
             >
               <div className="relative flex flex-row gap-2 items-center">
-                <span>{t("my-contrib", { ns: "background" })}</span>
+                <SmallText color="inherit" weight="semibold">
+                  {t("my-contrib", { ns: "background" })}
+                </SmallText>
                 <FaArrowRight />
               </div>
             </Button>

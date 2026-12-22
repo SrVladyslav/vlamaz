@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { useAllowScrollWithBackup } from '@/hooks/useAllowScrollWithBackup'
 import { IoClose } from "react-icons/io5";
 import { Button } from '@/components/ui/button';
+import { SmallText } from '@/components/ui/text';
 
 const useMediaQuery = (width:number) => {
     const [targetReached, setTargetReached] = useState(false);
@@ -240,14 +241,14 @@ const Popup = ({
                             <div className='relative w-full pt-5 gap-3 px-5 sm:px-10 flex justify-center'>
                                 {isCloseBtnDefault&&
                                     <Button
-                                        variant="solid"
-                                        size="lg"
-                                        className='text-[var(--foreground-4)] font-medium bg-[var(--background-2)]
-                                            hover:bg-[var(--background-2)] w-full sm:w-fit
-                                            hover:text-[var(--foreground-2)]'
+                                        variant="gray"
+                                        size="md"
+                                        className='w-full sm:w-fit'
                                         onClick={handleClose}
                                     >
-                                        {isCloseBtnDefaultText? isCloseBtnDefaultText: 'Cerrar'}
+                                        <SmallText color="inherit" weight="semibold">
+                                            {isCloseBtnDefaultText? isCloseBtnDefaultText: 'Cerrar'}
+                                        </SmallText>
                                     </Button>
                                 }
                                 {endContent}

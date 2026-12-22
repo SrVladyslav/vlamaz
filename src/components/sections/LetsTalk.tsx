@@ -3,6 +3,7 @@
 import React from "react";
 import { useTheme } from "next-themes";
 import { Button } from "@/components/ui/button";
+import { SmallText } from "@/components/ui/text";
 import Link from "next/link";
 import Image from "next/image";
 import dynamic from "next/dynamic";
@@ -78,16 +79,14 @@ const LetsTalk = () => {
           >
             <Button
               asChild
-              variant="solid"
-              size="lg"
-              className="text-[var(--foreground)] font-medium bg-transparent group duration-75
-                            bg-[var(--background-2)] hover:text-[var(--foreground-2)] tracking-wider
-                            border-[2px] border-[var(--foreground-2)] hover:border-[var(--foreground-2)]
-                        "
+              variant="default"
+              size="default"
             >
               <Link href="/contact">
-                <span>{t("contact-8", { ns: "misc" })}</span>
-                <FaArrowRight className="icon-mini mt-[0px] duration-75 fill-[var(--foreground)] group-hover:fill-[var(--foreground-2)]" />
+                <SmallText color="inherit" weight="semibold">
+                  {t("contact-8", { ns: "misc" })}
+                </SmallText>
+                <FaArrowRight className="icon-mini" />
               </Link>
             </Button>
           </motion.div>

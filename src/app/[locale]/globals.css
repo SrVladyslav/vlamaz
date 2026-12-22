@@ -15,7 +15,23 @@
   --max-width-readable100: 100ch;
 }
 
+/* shadcn-style token names used by the ported Falquor ui components (button,
+   text). They point at Vlamaz variables, so they follow the data-theme switch. */
+@theme inline {
+  --color-primary: var(--btn-cta);
+  --color-muted: var(--background-2);
+  --color-muted-foreground: var(--foreground-3);
+  --color-foreground: var(--foreground);
+  --color-border: var(--background-2);
+  --color-accent: var(--background-2);
+  --color-ring: var(--btn-cta);
+  --color-destructive: var(--red);
+}
+
 :root {
+  --background-primary: var(--btn-cta);
+  --muted-foreground: var(--foreground-3);
+  --secondary-foreground: var(--foreground-3);
   /* color-scheme: dark; */
   --foreground: #2B2E36;
   --foreground-2: #131313;
@@ -36,6 +52,7 @@
   --semitransparent-bg-2: rgba(0,0,0,0.10);
   --semitransparent-bg-3: rgba(0,0,0,0.3);
   --btn-cta: #F9AD05;
+  --btn-cta-text: #3B2300; /* warm dark brown: 7.7:1 on --btn-cta */
   --btn-cta-2: #131313;
   --yellow: #F9AD05;
   --yellow-2: rgb(249, 173, 5, 0.6);
@@ -116,6 +133,47 @@ body {
 }
 .secondary-font {
   font-family: var(--font-great-vibes);
+}
+/* Cookie banner: raised card that follows the theme. Tinted surface, visible
+   border, strong shadow and a thin yellow line on top so it separates from the page. */
+:root {
+  --cookie-bg: #f4f4f6;
+  --cookie-border: #d9d9de;
+  --cookie-hover: rgba(0, 0, 0, 0.06);
+  --cookie-shadow: 0 10px 40px -8px rgba(0, 0, 0, 0.28), 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+[data-theme='dark'] {
+  --cookie-bg: #2a2a2e;
+  --cookie-border: rgba(255, 255, 255, 0.1);
+  --cookie-hover: rgba(255, 255, 255, 0.08);
+  --cookie-shadow: 0 10px 40px -8px rgba(0, 0, 0, 0.7), 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+.cookie-surface {
+  background: var(--cookie-bg);
+  border-color: var(--cookie-border);
+  box-shadow: inset 0 3px 0 var(--yellow), var(--cookie-shadow);
+}
+
+/* Dropdown open/close: fade + zoom-95 + small slide away from the trigger
+   (what tw-animate-css gives FALQUOR's shadcn dropdown, without the dependency). */
+.dropdown-pop {
+  --dp-y: 0px;
+  transform-origin: var(--radix-dropdown-menu-content-transform-origin);
+}
+.dropdown-pop[data-side="bottom"] { --dp-y: -8px; }
+.dropdown-pop[data-side="top"] { --dp-y: 8px; }
+.dropdown-pop[data-state="open"] { animation: dropdown-pop-in 150ms ease-out; }
+.dropdown-pop[data-state="closed"] { animation: dropdown-pop-out 120ms ease-in forwards; }
+@keyframes dropdown-pop-in {
+  from { opacity: 0; transform: translateY(var(--dp-y)) scale(0.95); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes dropdown-pop-out {
+  from { opacity: 1; transform: none; }
+  to { opacity: 0; transform: scale(0.95); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dropdown-pop[data-state] { animation: none; }
 }
 .no-bg-scroll {
   /* overflow-x: hidden; */

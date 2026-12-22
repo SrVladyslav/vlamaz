@@ -14,7 +14,7 @@ const NextSectionBtn =(
             onClick={()=>{
                 scrollToHashWithOffset(scrollId, topOffset)
             }}
-            variant='light'
+            variant='ghost'
             className='relative p-1.5 m-0 min-w-0 min-h-0 border-[2px] md:border-[3px] 
                 border-[var(--foreground)] flex items-center justify-center rounded-full 
                 animate-bounce h-[33px] min-h-[33px] md:h-[44px] md:min-h-[44px]

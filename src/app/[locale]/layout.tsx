@@ -7,8 +7,12 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { Providers } from "./providers";
-import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Analytics } from "@vercel/analytics/next";
+
+// Cookie consent
+import CookieBannerLoader from "@/components/cookies/CookieBannerLoader";
+import AnalyticsLoader from "@/components/cookies/AnalyticsLoader";
+import { COOKIE_TEXT_KEYS, type CookieTexts } from "@/lib/cookieConsent";
+import initTranslations from "@/app/i18n";
 
 // SEO
 import JsonLd from "@/components/seo/JsonLd";
@@ -49,6 +53,14 @@ export default async function RootLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const { locale } = await params;
+
+  // The root layout has no i18n provider, so resolve the consent strings
+  // here (navbar namespace) and hand them to the client banner as plain props.
+  const { t } = await initTranslations(locale, ["navbar"]);
+  const cookieTexts = Object.fromEntries(
+    COOKIE_TEXT_KEYS.map((key) => [key, t(key)]),
+  ) as CookieTexts;
+
   return (
     <html
       lang={locale}
@@ -75,8 +87,8 @@ export default async function RootLayout({
       <body>
         <Providers>
           {children}
-          <SpeedInsights />
-          <Analytics />
+          <CookieBannerLoader texts={cookieTexts} />
+          <AnalyticsLoader />
         </Providers>
       </body>
     </html>

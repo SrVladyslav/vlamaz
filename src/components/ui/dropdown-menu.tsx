@@ -8,6 +8,8 @@ import { cn } from "@/lib/utils";
 const DropdownMenu = DropdownMenuPrimitive.Root;
 const DropdownMenuTrigger = DropdownMenuPrimitive.Trigger;
 
+// shadcn-style content (same shape as FALQUOR's), using vlamaz colour tokens.
+// `dropdown-pop` (globals.css) provides the fade/zoom/slide open + close animation.
 const DropdownMenuContent = React.forwardRef<
   React.ElementRef<typeof DropdownMenuPrimitive.Content>,
   React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Content>
@@ -17,7 +19,8 @@ const DropdownMenuContent = React.forwardRef<
       ref={ref}
       sideOffset={sideOffset}
       className={cn(
-        "z-[9500] min-w-[8rem] overflow-hidden rounded-3xl border border-[var(--foreground-3)]/10 bg-[var(--background)] p-2 shadow-lg",
+        "dropdown-pop z-[9500] min-w-[8rem] space-y-1 overflow-x-hidden overflow-y-auto rounded-2xl border border-[var(--background-2)] bg-[var(--background)] p-2 shadow-lg",
+        "max-h-(--radix-dropdown-menu-content-available-height)",
         className,
       )}
       {...props}
@@ -33,7 +36,10 @@ const DropdownMenuItem = React.forwardRef<
   <DropdownMenuPrimitive.Item
     ref={ref}
     className={cn(
-      "relative z-[9999] flex cursor-pointer select-none items-center rounded-full px-3 py-2 text-sm font-medium text-[var(--foreground-3)] outline-none transition-colors data-[highlighted]:bg-[var(--foreground)] data-[highlighted]:text-[var(--background)]",
+      "relative flex h-10 cursor-pointer select-none items-center gap-2 rounded-2xl px-3.5 py-1.5 text-sm font-medium text-[var(--foreground-3)] outline-none transition-colors",
+      "data-[highlighted]:bg-[var(--background-2)] data-[highlighted]:text-[var(--foreground)]",
+      "data-[active=true]:bg-[var(--background-2)] data-[active=true]:text-[var(--foreground)]",
+      "data-[disabled]:pointer-events-none data-[disabled]:opacity-50",
       className,
     )}
     {...props}

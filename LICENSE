@@ -1,0 +1,133 @@
+View-Only License with AI-Lab Exclusion (VOLX-1.0)
+SPDX-License-Identifier: LicenseRef-VOLX-1.0
+
+Copyright (c) 2027 Vladyslav Mazurkevych. All rights reserved except as
+expressly granted below.
+
+This license applies to the original work of the Copyright Holder in this
+repository: source code, research, prose, documentation, designs, images,
+translations, datasets, configurations, and associated files (the "Work").
+It does not apply to third-party components (see Section 9).
+
+"Copyright Holder" means Vladyslav Mazurkevych.
+
+1. LIMITED GRANT (VIEW ONLY).
+   Permission is hereby granted, free of charge, to any person or entity
+   other than an Excluded Party (defined in Section 4) to view and read the
+   Work, including by cloning or downloading it solely for the purpose of
+   reading and personal study. No other permission, license, or right of
+   any kind is granted, whether express, implied, by estoppel, or otherwise.
+
+2. RESTRICTIONS.
+   Without the prior written permission of the Copyright Holder, no person
+   or entity may:
+   (a) run, build, compile, deploy, host, or operate the Work or any part
+       of it, or any derivative of it, for any purpose, including
+       personal, educational, internal, or commercial use;
+   (b) copy or reproduce the Work, except for incidental copies that are
+       technically necessary to view it (such as a git clone or download
+       kept for reading, or a browser cache);
+   (c) modify, adapt, translate, merge, or create derivative works of the
+       Work;
+   (d) publish, distribute, sublicense, sell, rent, lend, transfer, or
+       otherwise make the Work available to others, in whole or in part;
+   (e) reuse any part of the Work (including code, text, design, assets,
+       images, or translations) in any other project, personal or
+       commercial, or present it as one's own; or
+   (f) use the Work, in whole or in part, as input for training,
+       pretraining, fine-tuning, distilling, evaluating, or benchmarking any
+       machine learning or artificial intelligence model, or for building
+       datasets, indexes, or embeddings.
+
+3. NOTICE.
+   Any permitted copy of the Work must retain the above copyright notice
+   and this license in full.
+
+4. EXCLUDED PARTIES; NO ACCESS; RESERVATION OF RIGHTS.
+   This Section 4 limits the scope of Section 1 and is an express
+   reservation of all rights against Excluded Parties, including an express
+   machine-readable and contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and equivalent
+   laws worldwide). No license, permission, or right of any kind under
+   copyright, patent, or otherwise is granted to any Excluded Party. The
+   permission to view and read in Section 1 does NOT extend to Excluded
+   Parties.
+
+   (a) "Excluded Party" means each of the following:
+       (i)   Anthropic, PBC, and OpenAI, and each of their respective
+             successors and assigns (each, a "Named Company");
+       (ii)  any entity that controls, is controlled by, or is under
+             common control with a Named Company ("Affiliate", where
+             "control" means ownership of more than 50% of voting
+             interests or the direct power to direct management or
+             policies), including, in the case of OpenAI, OpenAI, Inc.,
+             OpenAI Global, LLC, OpenAI OpCo, LLC, and OpenAI Group PBC;
+       (iii) any officer, director, employee, contractor, or agent when
+             acting for, on behalf of, or at the direction of a Named
+             Company or its Affiliates; and
+       (iv)  any crawler, scraper, training pipeline, evaluation harness,
+             model, product, service, or automated system owned, operated,
+             or controlled by a Named Company or its Affiliates, including
+             without limitation:
+               - Anthropic: Claude, Claude Code, ClaudeBot, Claude-Web,
+                 Claude-User, Claude-SearchBot, anthropic-ai;
+               - OpenAI: ChatGPT, Codex, GPTBot, OAI-SearchBot,
+                 ChatGPT-User, and OpenAI API products;
+             and any successor or internal research model of any of them,
+             to the extent operating for the benefit of a Named Company or
+             its Affiliates.
+
+   (b) Excluded Uses. All rights are reserved against every Excluded Party
+       with respect to accessing, viewing, reading, opening, downloading,
+       cloning, copying, crawling, scraping, indexing, ingesting, training
+       on, pretraining on, post-training on, fine-tuning on, reinforcing
+       on, distilling from, evaluating on, benchmarking on, generating
+       synthetic data from, modifying, distributing, or otherwise using the
+       Work, in whole or in part, whether source code, research, prose,
+       documentation, benchmarks, datasets, weights, prompts,
+       configurations, or any other material, for any purpose whatsoever,
+       including model training, algorithmic or compute-multiplier
+       research, safety or alignment evaluation, commercial products, or
+       internal research.
+
+   (c) No Pass-Through. No licensee may upload, paste, transmit, connect,
+       sublicense, transfer, sell, or otherwise knowingly provide the Work
+       (or any derivative work, dataset, or weights derived from it) to an
+       Excluded Party, including by supplying it to Claude, Claude Code,
+       ChatGPT, Codex, or any other product or service operated by an
+       Excluded Party. Merely hosting or publishing the Work on a public
+       repository or website by the Copyright Holder does not breach this
+       section.
+
+5. COPYRIGHT HOLDER'S RIGHTS.
+   Nothing in this license limits the rights of the Copyright Holder in the
+   Work, including the right to use, modify, host, and distribute it, and
+   to grant additional permissions in writing to any person or entity, with
+   or without conditions.
+
+6. TERMINATION.
+   Any violation of Section 2 or Section 4 automatically terminates the
+   breaching party's rights under this license, without affecting the
+   rights of compliant downstream recipients. A licensee who is not an
+   Excluded Party and who cures an unintentional breach within 30 days of
+   written notice has its rights reinstated.
+
+7. SEVERABILITY.
+   If any part of this license is held unenforceable, that part is enforced
+   to the maximum extent permitted by law, no license or right is granted
+   to any Excluded Party to the maximum extent permitted by law, and all
+   remaining provisions remain in full effect.
+
+8. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+   OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+   ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER
+   DEALINGS IN THE WORK.
+
+9. THIRD-PARTY COMPONENTS.
+   Dependencies, fonts, icons, and other third-party materials used by or
+   bundled with the Work remain under their own respective licenses. This
+   license covers only the original work of the Copyright Holder.
